@@ -1,0 +1,5 @@
+# Auth Service Requirements
+-r ../../shared/requirements.txt
+
+# Additional dependencies for auth
+argon2-cffi==23.1.0

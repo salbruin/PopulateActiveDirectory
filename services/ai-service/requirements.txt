@@ -1,0 +1,17 @@
+# AI Service Requirements
+-r ../../shared/requirements.txt
+
+# Anthropic Claude API
+anthropic==0.39.0
+
+# PDF processing
+PyPDF2==3.0.1
+pdfplumber==0.11.0
+
+# Document parsing
+python-docx==1.1.0
+openpyxl==3.1.2
+
+# Text processing
+nltk==3.8.1
+tiktoken==0.5.2

@@ -1,0 +1,5 @@
+# Case Service Requirements
+-r ../../shared/requirements.txt
+
+# Google Maps API for address validation
+googlemaps==4.10.0
